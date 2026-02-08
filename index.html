@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>For Rutu ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  height:100vh;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(to bottom,#fff1f5,#ffe4ec);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+/* ❤️ HEART ANIMATION */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  color:#ff5c8a;
+  font-size:18px;
+  animation:floatHeart 6s linear infinite;
+  opacity:0.7;
+  z-index:0;
+}
+@keyframes floatHeart{
+  from{transform:translateY(0) scale(1)}
+  to{transform:translateY(-110vh) scale(1.6)}
+}
+
+.page{
+  display:none;
+  width:100%;
+  height:100%;
+  justify-content:center;
+  align-items:center;
+  z-index:1;
+}
+.page.active{display:flex}
+
+.card{
+  background:rgba(255,255,255,0.97);
+  width:94%;
+  max-width:480px;
+  max-height:92vh;
+  padding:26px;
+  border-radius:22px;
+  text-align:center;
+  box-shadow:0 15px 40px rgba(0,0,0,0.15);
+  animation:fadeIn .8s ease;
+  overflow:hidden;
+}
+
+.page#p4 .card{
+  overflow-y:auto;
+  -webkit-overflow-scrolling:touch;
+}
+
+h1{font-family:'Great Vibes',cursive;font-size:38px;color:#c2185b}
+h2{font-family:'Playfair Display',serif;color:#880e4f}
+p{font-size:16px;color:#444;margin:18px 0}
+
+img{
+  width:100%;
+  border-radius:16px;
+  margin-bottom:18px;
+}
+
+button{
+  padding:14px 32px;
+  font-size:16px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  margin:10px;
+}
+
+.next,.yes{background:#e91e63;color:#fff}
+.no{background:#eee;color:#333}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(25px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.letter{
+  background:#fffdf7;
+  border:1px solid #e6d8c3;
+  padding:22px 18px;
+  border-radius:10px;
+  font-family:'Dancing Script',cursive;
+  font-size:19px;
+  line-height:1.8;
+  color:#3b2f2f;
+  box-shadow: inset 0 0 0 1px #f3e7d3,
+              0 10px 25px rgba(0,0,0,0.15);
+  text-align:left;
+}
+
+.letter h3{font-size:26px;margin-bottom:14px}
+.signature{margin-top:24px;font-size:22px}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="p1">
+  <div class="card">
+    <h1>Hey Rutu 💕</h1>
+    <img src="page1.gif">
+    <p>I have made something for my wife.</p>
+    <button class="next" onclick="go('p2')">Next ➝</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="p2">
+  <div class="card">
+    <h2>Something From My Heart…</h2>
+    <img src="page2.gif">
+    <p>You make simple moments feel special just by being there and I love your presence more than anything.</p>
+    <button class="next" onclick="go('p3')">Next ➝</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="p3">
+  <div class="card">
+    <h2>Rutu 💖</h2>
+    <img src="page3.gif">
+    <p style="font-size:18px;">Will you be my Valentine?</p>
+    <button class="yes" onclick="go('pYes')">YES 💕</button>
+    <button class="no" onclick="go('pNo')">NO 😒</button>
+  </div>
+</div>
+
+<!-- NO PAGE -->
+<div class="page" id="pNo">
+  <div class="card">
+    <h2>Batau abhi Rutuja 😠</h2>
+    <img src="page5.gif">
+    <p>Chup chap click on YES 😣<br>Ab press YES 💖</p>
+    <button class="yes" onclick="go('pYes')">YES 💕</button>
+  </div>
+</div>
+
+<!-- YES CONFIRMATION -->
+<div class="page" id="pYes">
+  <div class="card">
+    <h2>You really said YES babu 🥺💖</h2>
+    <img src="page6.gif">
+    <p>This means the world to me 🥰</p>
+    <button class="yes" onclick="go('p4')">Come here ❤️</button>
+  </div>
+</div>
+
+<!-- LETTER PAGE -->
+<div class="page" id="p4">
+  <div class="card">
+    <h1>For You ❤️</h1>
+    <img src="page4.gif">
+
+    <div class="letter">
+      <h3>My Dearest Rutu,</h3>
+
+      Thank you for being my <i>first love</i>, my <i>first kiss</i>,
+      and my <i>first partner</i> in this beautiful journey of life.<br><br>
+
+      With you, everything feels more real, more meaningful.
+      I want to be with you till my <b>last breath</b>,
+      and I want to see you happy — with me —
+      as we spend our coming days, weeks, months, and years together.<br><br>
+
+      I love you for who you are,
+      the way you behave,
+      the way you smile,
+      and the kisses we share that make my world pause for a moment.<br><br>
+
+      I don’t want a perfect story —
+      I just want <b>you</b>.
+      Only you.
+      For the rest of my life.
+
+      <div class="signature">
+        Yours, and only yours,<br>
+        <b>Aditya ❤️</b>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:26px;">
+      <button class="yes" onclick="sendWhatsApp()">I am saying YES 💖</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function go(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function sendWhatsApp(){
+  window.location.href =
+  "https://wa.me/919389552042?text=I%20am%20saying%20YES%20💖";
+}
+
+/* ❤️ HEART CREATOR */
+setInterval(()=>{
+  const h=document.createElement('div');
+  h.className='heart';
+  h.innerHTML='❤';
+  h.style.left=Math.random()*100+'vw';
+  h.style.fontSize=(14+Math.random()*20)+'px';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),6000);
+},600);
+</script>
+
+</body>
+</html>
